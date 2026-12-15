@@ -43,12 +43,17 @@
 - 갤럭시 S26이랑 S26 울트라 가격 비교해 줘
 - 아반떼 타이어 4개 오늘 얼마야?
 
+## 등록된 곳 (Listed on)
+
+- 공식 MCP 목록 (registry.modelcontextprotocol.io): `com.badakga/coupang-price-history`
+- [mcpservers.org](https://mcpservers.org/servers/yks85262-lab/badakga-mcp)
+- 카카오 PlayMCP: 바닥가 - 쿠팡 가격 기록
+
 ## 알아 두세요 (Notes)
 
 - 가격은 **확인 시각 기준**이에요. 결제 전 쿠팡에서 다시 확인하세요.
 - 바닥가는 앞으로의 가격을 예측하지 않고, 품질을 평가하지 않아요.
 - 바닥가는 쿠팡 파트너스 활동으로 수수료를 받아요. 응답의 상품 링크에는 파트너스 링크가 들어 있어요.
-- 공식 MCP 목록: `com.badakga/coupang-price-history` (registry.modelcontextprotocol.io)
 
 ## 문의
 
